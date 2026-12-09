@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111316">
+  <title>The Quiet Below</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="story.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="wordmark" href="#">NIGHTFALL <span>/ INTERACTIVE</span></a><button id="restart" class="text-button" type="button">Restart story</button></header>
+    <section class="hero"><div class="eyebrow"><span class="pulse"></span> A SHORT HORROR ADVENTURE</div><h1>The Quiet<br><em>Below</em></h1><p class="subtitle">Bellwether House has been empty for eleven years.<br>Tonight, someone is answering the telephone.</p></section>
+    <section class="game-grid" aria-label="Game">
+      <article class="story-card"><div class="roomline"><span id="chapter">CHAPTER 01</span><span class="divider">/</span><span id="room-name">THE FRONT DOOR</span></div><div id="log" class="log" aria-live="polite"></div><div id="choices" class="choices"></div><form id="command-form" class="command-form"><label for="command">>_</label><input id="command" autocomplete="off" placeholder="Try “look” or “inspect the telephone”…" aria-label="Enter a command"><button type="submit" aria-label="Send command">↗</button></form><div class="command-hint">TYPE A COMMAND <span>OR</span> CHOOSE AN ACTION ABOVE</div></article>
+      <aside class="side-panel"><div class="panel-heading">CONDITION</div><div class="stat"><div class="stat-label"><span>HEALTH</span><span id="health-value">100</span></div><div class="meter"><span id="health-meter" class="health"></span></div></div><div class="stat"><div class="stat-label"><span>NERVE</span><span id="nerve-value">100</span></div><div class="meter"><span id="nerve-meter" class="nerve"></span></div></div><div class="panel-heading inventory-heading">CARRYING <span id="item-count">00</span></div><ul id="inventory" class="inventory"><li class="empty">Nothing yet</li></ul><div class="tip"><span>FIELD NOTE</span><p>Some things respond to being examined. The house listens when you speak.</p></div><div class="save-note">YOUR STORY PROGRESS IS SAVED<br>IN THIS TAB</div></aside>
+    </section>
+    <footer>THE QUIET BELOW <span>·</span> A STORY ABOUT WHAT WE LEAVE UNANSWERED</footer>
+  </main>
+</body>
+</html>
