@@ -1,10 +1,10 @@
 const CONFIG = {
   sunoProfile: 'https://suno.com/@thejavawockee',
   spotifyArtist: 'https://open.spotify.com/artist/2jlUzpM2pe2yn9NtjjgxVA?si=KzKqrHSDSQe5PG3lijsbfg',
-  spotifyEmbed: 'https://open.spotify.com/embed/artist/2jlUzpM2pe2yn9NtjjgxVA?utm_source=generator&theme=0&si=ccdb1b346793434e',
+  spotifyEmbed: 'https://open.spotify.com/embed/artist/2jlUzpM2pe2yn9NtjjgxVA?utm_source=generator&si=7ef2b008b9d24472',
   twitchUsername: 'thejavawockee',
   youtubeChannel: 'https://www.youtube.com/@JavaWok',
-  youtubeVideoId: '',
+  youtubeVideoId: 'https://youtu.be/OQ73rHBqjnY?si=rBGGYxXtFZ3u5g8q',
 };
 
 const coinScreen = document.querySelector('#coin-screen');
@@ -135,3 +135,4 @@ async function loadTracks() {
 }
 
 loadTracks();
+
