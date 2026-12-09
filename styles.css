@@ -4,3 +4,18 @@
 .contact-intro{color:var(--muted);font-size:13px;line-height:1.8}.contact-links{display:flex;flex-wrap:wrap;gap:12px}.contact-links .button{gap:10px}.contact-links .button span{color:var(--cyan);font:10px var(--mono);letter-spacing:0;text-transform:none}@media(max-width:700px){.contact-links{flex-direction:column;align-items:stretch}.contact-links .button{justify-content:center}}
 
 .spotify-section .embed-shell{min-height:352px;border-radius:12px}.spotify-section .embed-shell iframe{height:352px;border-radius:12px}
+
+/* Subtle neon motion across the arcade page */
+@keyframes arcade-ambient{from{background-position:50% 0%;filter:saturate(.96)}to{background-position:52% 3%;filter:saturate(1.04)}}
+@keyframes cabinet-glow{from{box-shadow:inset 0 0 17px #ff4fd844,0 0 12px #42f5ff33}to{box-shadow:inset 0 0 25px #ff4fd866,0 0 23px #42f5ff66}}
+@keyframes logo-pulse{from{box-shadow:0 0 10px #42f5ff33}to{box-shadow:0 0 23px #42f5ff88}}
+@keyframes page-enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.site{animation:arcade-ambient 14s ease-in-out infinite alternate}
+.coin-logo{animation:logo-pulse 3s ease-in-out infinite alternate}
+.arcade-screen{animation:cabinet-glow 4s ease-in-out infinite alternate}
+.section{animation:page-enter .65s ease both}
+.game-card{animation:page-enter .5s ease both}
+.game-card:nth-child(2){animation-delay:.05s}.game-card:nth-child(3){animation-delay:.1s}.game-card:nth-child(4){animation-delay:.15s}.game-card:nth-child(5){animation-delay:.2s}.game-card:nth-child(6){animation-delay:.25s}.game-card:nth-child(7){animation-delay:.3s}
+.record{animation:record-turn 24s linear infinite}
+@keyframes record-turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.site,.coin-logo,.arcade-screen,.section,.game-card,.record{animation:none!important}}
